@@ -1,5 +1,7 @@
 # Gongfeng IDE Antigravity Bridge
 
+> **Summary:** Lightweight VSIX patcher and Remote-SSH bridge for Tencent Gongfeng IDE (`TGit.tgit-desktop`) that keeps OAuth login and `vscode://` protocol handling in VS Code while automatically opening cloud workspaces in Antigravity IDE, Cursor, or Windsurf — including local-cache server pre-installation for air-gapped containers.
+
 一个轻量级补丁工具，用于改造工蜂 IDE 官方 VS Code 插件（`TGit.tgit-desktop` v2.1.12）：**保留 VS Code 侧的工蜂 OAuth 登录态与 `vscode://` 唤起入口**，在插件解析完云端容器的 SSH 地址和远程目录后，自动转交给 **Antigravity IDE**、**Antigravity 2.0**、**Cursor** 或 **Windsurf** 打开，从而在自己喜欢的 AI IDE 中开发工蜂云端工作空间。
 
 > [!NOTE]
